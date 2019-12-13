@@ -4,8 +4,9 @@
 
 </style>
 
-<script type="text/javascript">* 
-    // html dom 이 다 로딩된 후 실행된다.
+
+<script type="text/javascript">
+
     $(document).ready(function(){
         // menu 클래스 바로 하위에 있는 a 태그를 클릭했을때
         $(".menu>button").click(function(){
@@ -24,7 +25,9 @@
 </script>
 
 
+
 <li class="menu"  style="list-style: none; align-content: center;">
+
 	<button class="btn btn-outline-primary" type="button" onclick="" style="margin-bottom: 15px;" id="tab">▼</button>
 	<ul class="hide" style="list-style: none; text-align: left; padding:0; margin: 0;">
 		<li>
