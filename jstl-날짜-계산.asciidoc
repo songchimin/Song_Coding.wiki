@@ -11,6 +11,7 @@ startDate = 2017-07-27
 endDate = 2017-07-30
 <fmt:parseDate var="startDate_D"  value="${startDate }" pattern="yyyy-MM-dd"/>
 <fmt:parseDate var="endDate_D" value="${endDate }"  pattern="yyyy-MM-dd"/>
+
  
 startTime = 0215
 endTime = 0100
