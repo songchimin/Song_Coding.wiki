@@ -41,3 +41,8 @@ Step3. <fmt:parseNumber>를 이용하여 Date >> Number 변환
 
 
 
+- 소수점 버리기
+<fmt:formatNumber type="number" pattern="0.0" value="${ ((nowdate - strDate) / (endDate - strDate)) * 100}"/>
+
+
+
